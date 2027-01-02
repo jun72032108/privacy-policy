@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보처리방침 - 번역렌즈</title>
 <style>
-  body { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; line-height: 1.7; color: #1b1d24; background: #fff; word-break: keep-all; overflow-wrap: anywhere; }
+  body { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; font-family: sans-serif; line-height: 1.7; color: #1b1d24; background: #fff; overflow-wrap: break-word; }
+  :lang(ko) { font-family: "Noto Sans KR", "Malgun Gothic", sans-serif; word-break: keep-all; }
+  section { scroll-margin-top: 10rem; }  /* #en 같은 주소로 들어와도 언어 메뉴가 보이게 해요 */
+  nav a { display: inline-block; margin-right: 16px; padding: 8px 0; }
+  nav a[aria-current] { color: inherit; font-weight: bold; text-decoration: none; }
   h1 { font-size: 1.6rem; line-height: 1.35; }
   h2 { margin-top: 2.2em; font-size: 1.15rem; }
   table { width: 100%; border-collapse: collapse; }
@@ -15,6 +19,15 @@
 </style>
 </head>
 <body>
+<nav>
+  <a href="#ko" lang="ko">한국어</a>
+  <a href="#en" lang="en">English</a>
+  <a href="#ja" lang="ja">日本語</a>
+  <a href="#zh-cn" lang="zh-CN">简体中文</a>
+  <a href="#zh-tw" lang="zh-TW">繁體中文</a>
+</nav>
+
+<section id="ko" lang="ko">
 <h1>번역렌즈 개인정보처리방침</h1>
 <p>최종 수정일: 2027년 1월 2일<br>
 적용 앱: 번역렌즈 (Translation Lens), com.sj.translator<br>
@@ -84,5 +97,328 @@
 
 <h2>10. 문의</h2>
 <p>이메일: <a href="mailto:daero20537@gmail.com">daero20537@gmail.com</a></p>
+</section>
+
+<section id="en" lang="en">
+<h1>Translation Lens Privacy Policy</h1>
+<p>Last updated: January 2, 2027<br>
+App: Translation Lens (번역렌즈), com.sj.translator<br>
+Developer: PSJ World (박서준)</p>
+
+<p>Translation Lens is an Android app that translates the text shown on your screen. This policy explains what information the app handles and what leaves your device.</p>
+
+<h2>1. Summary</h2>
+<ul>
+  <li>Screen images, recognized text and translations are processed only on your device. They are not saved or sent anywhere.</li>
+  <li>There is no sign-up or login, and the developer does not run any server that receives or stores user information.</li>
+  <li>Google ML Kit, which is used for text recognition and translation, sends diagnostic and usage information to Google. This does not include what is on your screen.</li>
+</ul>
+
+<h2>2. Screen capture</h2>
+<p>The app captures the screen only after you agree to the in-app notice and allow screen sharing in Android.</p>
+<ul>
+  <li>While Translation Lens is running, Android continuously passes screen images to the app. The app keeps only the most recent image in the device’s memory and discards the previous one when a new image arrives.</li>
+  <li>When you drop the lens, or change languages while a result is open, the app crops the area under the lens and reads the text in it. To read the text accurately, the crop includes a little space just above and below the box, but text outside the box is not used.</li>
+  <li>Images are not saved as files or recorded as video. The cropped image is deleted when text recognition finishes, and the screen image left in memory is deleted when you stop Translation Lens.</li>
+  <li>We recommend that you do not use Translation Lens while sensitive information such as passwords or card numbers is showing.</li>
+</ul>
+
+<h2>3. Information collected by Google ML Kit</h2>
+<p>The app uses Google ML Kit for text recognition, language detection and translation. According to Google, ML Kit does not send the content you input to Google servers during this process. However, it sends the following information to Google for diagnostics and usage analytics.</p>
+<ul>
+  <li>Device information: manufacturer, model, Android version and similar details</li>
+  <li>App information: the app’s package name and version</li>
+  <li>An identifier created for each installation: it is not intended to uniquely identify a user or device.</li>
+  <li>Performance and usage information: processing time, feature settings, size of input and output, records of feature use and model downloads, and error codes</li>
+  <li>Language information: the detected language, and the source and target languages selected for translation</li>
+</ul>
+<p>This information is sent over an encrypted connection (HTTPS). The developer does not receive it.</p>
+<ul>
+  <li><a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=en">ML Kit data disclosure</a></li>
+  <li><a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
+</ul>
+
+<h2>4. Translation model downloads</h2>
+<p>The first time you translate a language, its translation model file is downloaded to your device from Google servers. Once downloaded, the language can be translated without an internet connection.</p>
+
+<h2>5. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Purpose</th></tr>
+  <tr><td>Display over other apps</td><td>Shows the lens button and translations on top of other apps.</td></tr>
+  <tr><td>Screen capture (MediaProjection)</td><td>Reads the text where you drop the lens.</td></tr>
+  <tr><td>Foreground service</td><td>Keeps the lens working while you use other apps.</td></tr>
+  <tr><td>Notifications (Android 13 and later)</td><td>Lets you know that Translation Lens is running and lets you stop it from the notification.</td></tr>
+  <tr><td>Internet and network state</td><td>Downloads translation models and checks the connection. ML Kit’s diagnostic information is also sent over this connection.</td></tr>
+</table>
+
+<h2>6. Sharing of information</h2>
+<p>The developer does not sell user information or provide it to other companies. The app contains no ads. The information described in section 3 is sent directly from your device to Google by ML Kit.</p>
+
+<h2>7. Retention and deletion</h2>
+<ul>
+  <li>Screen images, recognized text and translations: not saved as files.</li>
+  <li>Selected languages and translation models: stored only on your device and deleted when you uninstall the app.</li>
+  <li>Information ML Kit has sent to Google: kept according to Google’s policies. The developer does not have this information and therefore cannot look it up or delete it.</li>
+</ul>
+
+<h2>8. Children’s privacy</h2>
+<p>Translation Lens is not directed at children under 14, and the developer does not collect personal information from children.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page and the date of the last update will be revised.</p>
+
+<h2>10. Contact</h2>
+<p>Email: <a href="mailto:daero20537@gmail.com">daero20537@gmail.com</a></p>
+</section>
+
+<section id="ja" lang="ja">
+<h1>翻訳レンズ プライバシーポリシー</h1>
+<p>最終更新日：2027年1月2日<br>
+対象アプリ：翻訳レンズ（번역렌즈、Translation Lens）、com.sj.translator<br>
+開発者：PSJ World（박서준）</p>
+
+<p>翻訳レンズは、画面に表示された文字を翻訳する Android アプリです。このポリシーでは、アプリが扱う情報と、端末の外に送られる情報について説明します。</p>
+
+<h2>1. 概要</h2>
+<ul>
+  <li>画面の画像、認識した文字、翻訳結果は端末の中だけで処理し、保存も送信もしません。</li>
+  <li>会員登録やログインはなく、開発者は利用者の情報を受け取ったり保管したりするサーバーを運営していません。</li>
+  <li>文字認識と翻訳に使う Google ML Kit が、診断と利用統計の情報を Google に送信します。画面の内容は含まれません。</li>
+</ul>
+
+<h2>2. 画面の読み取り</h2>
+<p>アプリ内の案内に同意し、Android の画面共有を許可した後にだけ、画面を読み取ります。</p>
+<ul>
+  <li>翻訳レンズの実行中は、Android が画面の画像をアプリに渡し続けます。アプリは最新の画像 1 枚だけを端末のメモリに置き、新しい画像が届くと前の画像を破棄します。</li>
+  <li>レンズを離したとき、または結果を開いたまま言語を変えたときに、レンズを置いた場所を切り抜いて文字を読み取ります。正確に読み取るために枠のすぐ上下も少し含めて切り抜きますが、枠の外の文字は使いません。</li>
+  <li>画像をファイルとして保存したり、動画として録画したりしません。切り抜いた画像は文字認識が終わると、メモリに残った画面の画像は翻訳レンズを終了すると消去されます。</li>
+  <li>パスワードやカード番号など、大切な情報が表示されているときは翻訳レンズを使わないことをおすすめします。</li>
+</ul>
+
+<h2>3. Google ML Kit が収集する情報</h2>
+<p>このアプリは Google ML Kit を使って文字認識、言語の検出、翻訳を行います。Google の説明によると、ML Kit はこの過程で入力された内容を Google のサーバーに送信しません。ただし、診断と利用統計のために次の情報を Google に送信します。</p>
+<ul>
+  <li>端末の情報：メーカー、モデル、Android のバージョンなど</li>
+  <li>アプリの情報：アプリのパッケージ名とバージョン</li>
+  <li>インストールごとに作られる識別子：利用者や端末を一意に特定するためのものではありません。</li>
+  <li>性能と利用の情報：処理時間、機能の設定、入力と出力のサイズ、機能の実行とモデルのダウンロードの記録、エラーコード</li>
+  <li>言語の情報：検出した言語と、翻訳のために選んだ翻訳元・翻訳先の言語</li>
+</ul>
+<p>この情報は暗号化された接続（HTTPS）で送信されます。開発者はこの情報を受け取りません。</p>
+<ul>
+  <li><a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=ja">ML Kit のデータ収集に関する説明</a></li>
+  <li><a href="https://policies.google.com/privacy?hl=ja">Google プライバシー ポリシー</a></li>
+</ul>
+
+<h2>4. 翻訳モデルのダウンロード</h2>
+<p>ある言語を初めて翻訳するときに、Google のサーバーから翻訳モデルのファイルを端末にダウンロードします。ダウンロードした言語は、インターネットに接続しなくても翻訳できます。</p>
+
+<h2>5. 使用する権限</h2>
+<table>
+  <tr><th>権限</th><th>使用目的</th></tr>
+  <tr><td>他のアプリの上に重ねて表示</td><td>レンズボタンと翻訳結果をほかのアプリの上に表示します。</td></tr>
+  <tr><td>画面の読み取り（MediaProjection）</td><td>レンズを離した場所の文字を読み取ります。</td></tr>
+  <tr><td>フォアグラウンド サービス</td><td>ほかのアプリを使っている間もレンズが動作し続けるようにします。</td></tr>
+  <tr><td>通知（Android 13 以降）</td><td>翻訳レンズが実行中であることをお知らせし、通知から終了できるようにします。</td></tr>
+  <tr><td>インターネットとネットワークの状態</td><td>翻訳モデルをダウンロードし、接続状態を確認します。ML Kit の診断情報もこの接続で送信されます。</td></tr>
+</table>
+
+<h2>6. 情報の共有</h2>
+<p>開発者は利用者の情報を販売したり、ほかの会社に提供したりしません。アプリに広告はありません。3 に記載した情報は、ML Kit が端末から Google に直接送信します。</p>
+
+<h2>7. 保存と削除</h2>
+<ul>
+  <li>画面の画像、認識した文字、翻訳結果：ファイルとして保存しません。</li>
+  <li>選んだ言語と翻訳モデル：端末の中だけに保存され、アプリをアンインストールすると一緒に削除されます。</li>
+  <li>ML Kit が Google に送信した情報：保存期間は Google のポリシーに従います。開発者はこの情報を持っていないため、照会や削除ができません。</li>
+</ul>
+
+<h2>8. お子様のプライバシー</h2>
+<p>翻訳レンズは 14 歳未満のお子様を対象としたアプリではなく、開発者はお子様の個人情報を収集しません。</p>
+
+<h2>9. ポリシーの変更</h2>
+<p>ポリシーを変更したときは、このページに掲載し、最終更新日を改めます。</p>
+
+<h2>10. お問い合わせ</h2>
+<p>メール：<a href="mailto:daero20537@gmail.com">daero20537@gmail.com</a></p>
+</section>
+
+<section id="zh-cn" lang="zh-CN">
+<h1>翻译镜头隐私权政策</h1>
+<p>最后更新日期：2027年1月2日<br>
+适用应用：翻译镜头（번역렌즈、Translation Lens），com.sj.translator<br>
+开发者：PSJ World（박서준）</p>
+
+<p>翻译镜头是一款翻译屏幕上所显示文字的 Android 应用。本政策说明应用会处理哪些信息，以及哪些信息会离开您的设备。</p>
+
+<h2>1. 概要</h2>
+<ul>
+  <li>屏幕图像、识别出的文字和译文仅在您的设备上处理，不会保存，也不会发送。</li>
+  <li>无需注册或登录，开发者不运营任何接收或保存用户信息的服务器。</li>
+  <li>用于文字识别和翻译的 Google ML Kit 会向 Google 发送诊断信息和使用统计信息，其中不包含屏幕内容。</li>
+</ul>
+
+<h2>2. 屏幕截取</h2>
+<p>只有在您同意应用内的说明并允许 Android 共享屏幕之后，应用才会截取屏幕。</p>
+<ul>
+  <li>翻译镜头运行期间，Android 会持续将屏幕图像传给应用。应用只在设备内存中保留最新的一张图像，收到新图像后即丢弃前一张。</li>
+  <li>当您放下镜头，或在结果打开时切换语言时，应用会裁剪镜头所在的区域并读取其中的文字。为了准确识别，裁剪时会包含翻译框上下的少量区域，但不会使用框外的文字。</li>
+  <li>图像不会保存为文件，也不会录制成视频。裁剪的图像在文字识别结束后清除，内存中剩余的屏幕图像在您停止翻译镜头后清除。</li>
+  <li>屏幕上显示密码、银行卡号等敏感信息时，建议不要使用翻译镜头。</li>
+</ul>
+
+<h2>3. Google ML Kit 收集的信息</h2>
+<p>应用使用 Google ML Kit 进行文字识别、语言检测和翻译。根据 Google 的说明，ML Kit 在此过程中不会将输入的内容发送到 Google 服务器，但会出于诊断和使用统计的目的向 Google 发送以下信息。</p>
+<ul>
+  <li>设备信息：制造商、型号、Android 版本等</li>
+  <li>应用信息：应用的软件包名称和版本</li>
+  <li>每次安装时生成的标识符：并非用于唯一识别用户或设备。</li>
+  <li>性能和使用信息：处理时间、功能设置、输入和输出的大小、功能运行和模型下载记录、错误代码</li>
+  <li>语言信息：检测到的语言，以及为翻译选择的源语言和目标语言</li>
+</ul>
+<p>这些信息通过加密连接（HTTPS）传输。开发者不会收到这些信息。</p>
+<ul>
+  <li><a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=zh-CN">ML Kit 数据收集说明</a></li>
+  <li><a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私权政策</a></li>
+</ul>
+
+<h2>4. 下载翻译模型</h2>
+<p>首次翻译某种语言时，会从 Google 服务器将翻译模型文件下载到您的设备。下载后，该语言无需连接互联网也能翻译。</p>
+
+<h2>5. 使用的权限</h2>
+<table>
+  <tr><th>权限</th><th>用途</th></tr>
+  <tr><td>显示在其他应用的上层</td><td>在其他应用上显示镜头按钮和译文。</td></tr>
+  <tr><td>屏幕截取（MediaProjection）</td><td>读取您放下镜头处的文字。</td></tr>
+  <tr><td>前台服务</td><td>让镜头在您使用其他应用时持续工作。</td></tr>
+  <tr><td>通知（Android 13 及以上版本）</td><td>提示翻译镜头正在运行，并可从通知中停止。</td></tr>
+  <tr><td>互联网和网络状态</td><td>下载翻译模型并检查连接状态。ML Kit 的诊断信息也通过此连接发送。</td></tr>
+</table>
+
+<h2>6. 信息共享</h2>
+<p>开发者不会出售用户信息，也不会将其提供给其他公司。应用中没有广告。第 3 节所述的信息由 ML Kit 从您的设备直接发送给 Google。</p>
+
+<h2>7. 保存与删除</h2>
+<ul>
+  <li>屏幕图像、识别出的文字和译文：不会保存为文件。</li>
+  <li>所选语言和翻译模型：仅保存在您的设备上，卸载应用时会一并删除。</li>
+  <li>ML Kit 发送给 Google 的信息：保存期限遵循 Google 的政策。开发者不持有这些信息，因此无法查询或删除。</li>
+</ul>
+
+<h2>8. 儿童隐私</h2>
+<p>翻译镜头并非面向未满 14 周岁的儿童，开发者不会收集儿童的个人信息。</p>
+
+<h2>9. 政策变更</h2>
+<p>本政策如有变更，将在本页面发布，并更新最后更新日期。</p>
+
+<h2>10. 联系方式</h2>
+<p>电子邮件：<a href="mailto:daero20537@gmail.com">daero20537@gmail.com</a></p>
+</section>
+
+<section id="zh-tw" lang="zh-TW">
+<h1>翻譯鏡頭隱私權政策</h1>
+<p>最後更新日期：2027年1月2日<br>
+適用應用程式：翻譯鏡頭（번역렌즈、Translation Lens），com.sj.translator<br>
+開發者：PSJ World（박서준）</p>
+
+<p>翻譯鏡頭是一款翻譯螢幕上所顯示文字的 Android 應用程式。本政策說明應用程式會處理哪些資訊，以及哪些資訊會離開您的裝置。</p>
+
+<h2>1. 摘要</h2>
+<ul>
+  <li>螢幕影像、辨識出的文字和譯文只會在您的裝置上處理，不會儲存，也不會傳送。</li>
+  <li>無須註冊或登入，開發者不經營任何接收或保存使用者資訊的伺服器。</li>
+  <li>用於文字辨識和翻譯的 Google ML Kit 會將診斷資訊和使用統計資訊傳送給 Google，其中不包含螢幕內容。</li>
+</ul>
+
+<h2>2. 螢幕擷取</h2>
+<p>只有在您同意應用程式內的說明並允許 Android 分享螢幕畫面之後，應用程式才會擷取螢幕。</p>
+<ul>
+  <li>翻譯鏡頭執行期間，Android 會持續將螢幕影像傳給應用程式。應用程式只在裝置記憶體中保留最新的一張影像，收到新影像後即捨棄前一張。</li>
+  <li>當您放下鏡頭，或在結果開啟時切換語言時，應用程式會裁切鏡頭所在的區域並讀取其中的文字。為了準確辨識，裁切時會包含翻譯框上下的少量區域，但不會使用框外的文字。</li>
+  <li>影像不會儲存為檔案，也不會錄製成影片。裁切的影像會在文字辨識結束後清除，記憶體中剩餘的螢幕影像會在您停止翻譯鏡頭後清除。</li>
+  <li>螢幕上顯示密碼、信用卡號碼等敏感資訊時，建議不要使用翻譯鏡頭。</li>
+</ul>
+
+<h2>3. Google ML Kit 收集的資訊</h2>
+<p>應用程式使用 Google ML Kit 進行文字辨識、語言偵測和翻譯。根據 Google 的說明，ML Kit 在此過程中不會將輸入的內容傳送到 Google 伺服器，但會基於診斷和使用統計的目的，將下列資訊傳送給 Google。</p>
+<ul>
+  <li>裝置資訊：製造商、型號、Android 版本等</li>
+  <li>應用程式資訊：應用程式的套件名稱和版本</li>
+  <li>每次安裝時產生的識別碼：並非用於識別特定使用者或裝置。</li>
+  <li>效能和使用資訊：處理時間、功能設定、輸入和輸出的大小、功能執行和模型下載記錄、錯誤代碼</li>
+  <li>語言資訊：偵測到的語言，以及為翻譯選擇的原文語言和譯文語言</li>
+</ul>
+<p>這些資訊透過加密連線（HTTPS）傳輸。開發者不會收到這些資訊。</p>
+<ul>
+  <li><a href="https://developers.google.com/ml-kit/android-data-disclosure?hl=zh-TW">ML Kit 資料收集說明</a></li>
+  <li><a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a></li>
+</ul>
+
+<h2>4. 下載翻譯模型</h2>
+<p>首次翻譯某種語言時，會從 Google 伺服器將翻譯模型檔案下載到您的裝置。下載後，該語言無須連上網際網路也能翻譯。</p>
+
+<h2>5. 使用的權限</h2>
+<table>
+  <tr><th>權限</th><th>用途</th></tr>
+  <tr><td>顯示在其他應用程式上層</td><td>在其他應用程式上顯示鏡頭按鈕和譯文。</td></tr>
+  <tr><td>螢幕擷取（MediaProjection）</td><td>讀取您放下鏡頭處的文字。</td></tr>
+  <tr><td>前景服務</td><td>讓鏡頭在您使用其他應用程式時持續運作。</td></tr>
+  <tr><td>通知（Android 13 以上版本）</td><td>提示翻譯鏡頭正在執行，並可從通知中停止。</td></tr>
+  <tr><td>網際網路和網路狀態</td><td>下載翻譯模型並檢查連線狀態。ML Kit 的診斷資訊也會透過此連線傳送。</td></tr>
+</table>
+
+<h2>6. 資訊分享</h2>
+<p>開發者不會販售使用者資訊，也不會將其提供給其他公司。應用程式中沒有廣告。第 3 節所述的資訊由 ML Kit 從您的裝置直接傳送給 Google。</p>
+
+<h2>7. 保存與刪除</h2>
+<ul>
+  <li>螢幕影像、辨識出的文字和譯文：不會儲存為檔案。</li>
+  <li>所選語言和翻譯模型：只會儲存在您的裝置上，解除安裝應用程式時會一併刪除。</li>
+  <li>ML Kit 傳送給 Google 的資訊：保存期限依照 Google 的政策。開發者不持有這些資訊，因此無法查詢或刪除。</li>
+</ul>
+
+<h2>8. 兒童隱私</h2>
+<p>翻譯鏡頭並非以未滿 14 歲的兒童為對象，開發者不會收集兒童的個人資訊。</p>
+
+<h2>9. 政策變更</h2>
+<p>本政策如有變更，將在本頁面公布，並更新最後更新日期。</p>
+
+<h2>10. 聯絡方式</h2>
+<p>電子郵件：<a href="mailto:daero20537@gmail.com">daero20537@gmail.com</a></p>
+</section>
+
+<script>
+  // 주소의 #en 같은 언어, 없으면 브라우저 언어로 보여줘요. 둘 다 없는 언어면 영어예요.
+  // 스크립트가 꺼져 있으면 모든 언어가 차례로 보여요
+  const sections = [...document.querySelectorAll('section')];
+  const links = [...document.querySelectorAll('nav a')];
+
+  function browserLanguage() {
+    for (const tag of navigator.languages) {
+      const language = tag.toLowerCase();
+      if (/^zh\b/.test(language)) return /hant|tw|hk|mo/.test(language) ? 'zh-tw' : 'zh-cn';
+      const match = sections.find(section => section.id === language.split('-')[0]);
+      if (match) return match.id;
+    }
+    return 'en';
+  }
+
+  function show() {
+    const wanted = location.hash.slice(1).toLowerCase();
+    const shown = sections.some(section => section.id === wanted) ? wanted : browserLanguage();
+    sections.forEach(section => { section.hidden = section.id !== shown; });
+    links.forEach(link => {
+      if (link.hash === '#' + shown) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    });
+    const section = document.getElementById(shown);
+    document.documentElement.lang = section.lang;
+    document.title = section.querySelector('h1').textContent;
+    scrollTo(0, 0);
+  }
+
+  addEventListener('hashchange', show);
+  show();
+</script>
 </body>
 </html>
